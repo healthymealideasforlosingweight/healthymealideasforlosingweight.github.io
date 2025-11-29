@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://healthymealideasforlosingweight.github.io/post-sitemap.xml
+Sitemap: https://healthymealideasforlosingweight.github.io/sitemap.rss
